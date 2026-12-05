@@ -38,11 +38,11 @@
                   <div class="terminal-line"><span class="prompt">$</span> cat about.txt</div>
                   <div class="terminal-processing" data-text="[Reading file...]"></div>
                   <div class="terminal-output line-delay-1" data-text="I build systems that make sense of messy data."></div>
-                  <div class="terminal-output line-delay-2" data-text="Focused on full-stack dev and problem-solving."></div>
+                  <div class="terminal-output line-delay-2" data-text="Focused on backend engineering, full-stack web, data modeling, and problem-solving."></div>
 
                   <div class="terminal-line"><span class="prompt">$</span> ls projects/</div>
                   <div class="terminal-processing" data-text="[Scanning directory...]"></div>
-                  <div class="terminal-output line-delay-3" data-text="loan-era-system/  hospital-management/  savings-tracker/"></div>
+                  <div class="terminal-output line-delay-3" data-text="fithub-gym-database-system/  library-seat-reservation-system/  taiwan-real-estate-ols/"></div>
 
                   <div class="terminal-line"><span class="prompt">$</span> <span class="cursor"></span></div>
               </div>
@@ -70,9 +70,24 @@
     <section id="projects" class="projects">
         <div class="container">
             <h2 class="section-title">What I've Built</h2>
-
+    
             <h3 class="project-category">Systems & Backend</h3>
             <div class="project-grid">
+                <div class="project-card">
+                    <h3>FitHub Gym Database System</h3>
+                    <p>A normalized MySQL 8.0 database (3NF across 10 tables) and Python front-desk CLI built to replace legacy gym spreadsheets. Enforces data integrity using ETL staging scripts, capacity triggers, stored procedures, and role-based access control.</p>
+                    <p class="project-why"><em>Why I built it:</em> To design a database layer that prevents bad data and overbooking before application code ever touches it.</p>
+                    <div class="project-tech">
+                        <span>MySQL 8.0</span>
+                        <span>Python</span>
+                        <span>SQL / ETL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://youtu.be/_qZCAP-V3s8" class="btn-small" target="_blank">▶ Demo Video</a>
+                        <a href="https://github.com/zmc-ong/fithub-gym-database-system" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+    
                 <div class="project-card">
                     <h3>Loan ERA System</h3>
                     <p>A comprehensive Loan Eligibility and Risk Assessment System built with Java, Swing, and MySQL. Evaluates loan applications and assesses borrower risk for financial institutions.</p>
@@ -84,25 +99,29 @@
                     </div>
                     <div class="project-links">
                         <a href="https://www.youtube.com/watch?v=I6VfDRhFOug" class="btn-small" target="_blank">▶ Demo Video</a>
-                        <a href="https://github.com/zmc-ong/loan-era-system" class="btn-small">GitHub</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <h3>Hospital Management System</h3>
-                    <p>A Python-based system for managing patient records, doctor schedules, and appointment data using JSON for local storage.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>JSON</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://www.youtube.com/watch?v=cLP0Zb-JlxU" class="btn-small" target="_blank">▶ Demo Video</a>
-                        <a href="https://github.com/zmc-ong/hospital-management-system" class="btn-small">GitHub</a>
+                        <a href="https://github.com/zmc-ong/loan-era-system" class="btn-small" target="_blank">GitHub</a>
                     </div>
                 </div>
             </div>
-
+    
             <h3 class="project-category">Web Applications</h3>
             <div class="project-grid">
+                <div class="project-card">
+                    <h3>Library Seat Reservation System</h3>
+                    <p>A Flask web application for university library seat bookings powered by an explicit Deterministic Finite Automaton (DFA). Validates every state transition (Available → Reserved → Occupied → Completed) to prevent double-booking and informal seat-saving.</p>
+                    <p class="project-why"><em>Why I built it:</em> To apply Automata Theory directly to solve real-world state and concurrency bugs in web apps.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>SQLite</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://youtu.be/-YABbTFZ8iA" class="btn-small" target="_blank">▶ Demo Video</a>
+                        <a href="https://github.com/zmc-ong/library-seat-reservation-system" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+    
                 <div class="project-card">
                     <h3>Simple Savings Tracker</h3>
                     <p>A web-based personal finance application that lets users log income, track expenses, and monitor savings goals. Built with HTML, CSS, JavaScript, PHP, and MySQL.</p>
@@ -114,11 +133,30 @@
                     </div>
                     <div class="project-links">
                         <a href="https://www.youtube.com/watch?v=PZLMy3sUSQE" class="btn-small" target="_blank">▶ Demo Video</a>
-                        <a href="https://github.com/zmc-ong/simple-savings-tracker" class="btn-small">GitHub</a>
+                        <a href="https://github.com/zmc-ong/simple-savings-tracker" class="btn-small" target="_blank">GitHub</a>
                     </div>
                 </div>
             </div>
-
+    
+            <h3 class="project-category">Data Science & Modeling</h3>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Taiwan Real Estate Valuation (Interpretable OLS)</h3>
+                    <p>An econometric hedonic pricing model built for a small-sample Kaggle competition (Rank #12). Uses domain-grounded feature engineering—including piecewise age hinges, winsorized transit distances, and spatial plateau capping—validated via 10-fold cross-validation.</p>
+                    <p class="project-why"><em>Why I built it:</em> To prove that transparent, statistically significant (p &lt; 0.01) linear models can outperform black-box ensembles on small datasets.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Statsmodels / OLS</span>
+                        <span>Pandas</span>
+                        <span>Jupyter</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://youtu.be/0oAo2X6p1TQ" class="btn-small" target="_blank">▶ Demo Video</a>
+                        <a href="https://github.com/zmc-ong/taiwan-real-estate-ols" class="btn-small" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+    
             <h3 class="project-category">Desktop & Object-Oriented Programming</h3>
             <div class="project-grid">
                 <div class="project-card">
@@ -129,23 +167,7 @@
                     </div>
                     <div class="project-links">
                         <a href="https://www.youtube.com/watch?v=B_SCMljBUqo" class="btn-small" target="_blank">▶ Demo Video</a>
-                        <a href="https://github.com/zmc-ong/hotel-restaurant-management-system" class="btn-small">GitHub</a>
-                    </div>
-                </div>
-            </div>
-
-            <h3 class="project-category">Other Work</h3>
-            <div class="project-grid">
-                <div class="project-card">
-                    <h3>Personal Website (School Project)</h3>
-                    <p>A basic multi-page website built for a school assignment. Includes five interconnected pages: Home, About, Gallery/Portfolio, Hobbies, and a Reflection page with insights from the term.</p>
-                    <div class="project-tech">
-                        <span>HTML5</span>
-                        <span>CSS3</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://www.youtube.com/watch?v=zAcTcm4b378" class="btn-small" target="_blank">▶ Demo Video</a>
-                        <a href="https://github.com/zmc-ong/personal-website" class="btn-small">GitHub</a>
+                        <a href="https://github.com/zmc-ong/hotel-restaurant-management-system" class="btn-small" target="_blank">GitHub</a>
                     </div>
                 </div>
             </div>
@@ -199,26 +221,28 @@
                     <ul>
                         <li>Python</li>
                         <li>Java</li>
+                        <li>SQL</li>
                         <li>JavaScript</li>
                         <li>HTML/CSS</li>
-                        <li>SQL</li>
                     </ul>
                 </div>
                 <div class="skill-category">
-                    <h3>Frameworks</h3>
+                    <h3>Frameworks & Libraries</h3>
                     <ul>
+                        <li>Flask</li>
                         <li>React</li>
                         <li>Node.js</li>
                         <li>Flutter</li>
+                        <li>Pandas / Statsmodels</li>
                     </ul>
                 </div>
                 <div class="skill-category">
-                    <h3>Tools</h3>
+                    <h3>Databases & Tools</h3>
                     <ul>
-                        <li>Git</li>
-                        <li>VS Code</li>
-                        <li>Android Studio</li>
+                        <li>MySQL</li>
+                        <li>SQLite</li>
                         <li>MongoDB</li>
+                        <li>Git &amp; Jupyter</li>
                     </ul>
                 </div>
             </div>
@@ -230,9 +254,9 @@
             <h2 class="section-title">Currently Learning</h2>
             <div class="learning-list">
                 <span>React fundamentals</span>
-                <span>Database normalization</span>
-                <span>Technical documentation</span>
-                <span>Clean code practices</span>
+                <span>Cloud deployment (AWS)</span>
+                <span>Automated testing &amp; CI/CD</span>
+                <span>System design patterns</span>
             </div>
         </div>
     </section>
@@ -260,7 +284,7 @@
 
     <footer>
         <p>&copy; 2026 Zophie Ong. All rights reserved.</p>
-        <p class="footer-extra">Last updated: November 2026</p>
+        <p class="footer-extra">Last updated: December 2026</p>
     </footer>
 </body>
 </html>
